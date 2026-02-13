@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Will You Be Naveed's Valentine?",
+  title: "Will You Be Naveed&apos;s Valentine?",
 };
 
 export default function RootLayout({

@@ -41,7 +41,7 @@ export default function Home() {
     <div className="container">
       <section>
         <div>
-          <p>♡ Will you be Naveed's Valentine? ♡</p>
+          <p>♡ Will you be Naveed&apos;s Valentine? ♡</p>
         </div>
         <div className="img-container">
           {image ? (
